@@ -560,10 +560,10 @@
     },
     {
       "name": "chairlift",
-      "version": "26.12.7",
-      "url": "https://github.com/projectbluefin/chairlift/releases/download/v26.12.7/chairlift_26.12.7_linux_amd64.tar.gz",
-      "filename": "chairlift-26.12.7-x86_64.tar.gz",
-      "sha512": "8a606954cc75eaf054da76410926224bc58f041dde2ec5ff94c4ada341379740f66e6799e138800f7741178b554d75dd5782ab6e8bba6c983843257fb757941a"
+      "version": "26.12.10",
+      "url": "https://github.com/projectbluefin/chairlift/releases/download/v26.12.10/chairlift_26.12.10_linux_amd64.tar.gz",
+      "filename": "chairlift-26.12.10-x86_64.tar.gz",
+      "sha512": "56267c9f8351c3ab704a7c114be9830ee84917553565f5dcea5067348da3eca8fb016a753ab71c898fbe72f1d8b8ec3e4167ceface45e6f6ad5a8e9d093d8aaa"
     },
     {
       "name": "chromaprint",
@@ -999,13 +999,11 @@
     },
     {
       "name": "fastfetch",
-      "version": "2.70.0",
-      "url": "https://github.com/fastfetch-cli/fastfetch/archive/2.70.0/fastfetch-2.70.0.tar.gz",
-      "filename": "fastfetch-2.70.0.tar.gz",
-      "sha512": "72843e7a411bc2d6f32bd1b8800758b6a3f4e3519b6a044134c578fed0a6345ce35b6001ceffcdf2bd5b5ac6dd9c27e0662a051439f57a17fd4145657b2da571",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/fastfetch/fastfetch-2.70.0.tar.gz/sha512/72843e7a411bc2d6f32bd1b8800758b6a3f4e3519b6a044134c578fed0a6345ce35b6001ceffcdf2bd5b5ac6dd9c27e0662a051439f57a17fd4145657b2da571/fastfetch-2.70.0.tar.gz"
-      ]
+      "version": "2.73.0",
+      "url": "https://github.com/fastfetch-cli/fastfetch/archive/2.73.0/fastfetch-2.73.0.tar.gz",
+      "filename": "fastfetch-2.73.0.tar.gz",
+      "sha512": "9a132dab0a514905bdbb4323b08d08c769ca340605fc4c9c62312a24fd9515718a73cd27e2304afc306fde6c3f420b99185031d4d48d1f1c846ef0b8b6256c1c",
+      "fallback_urls": []
     },
     {
       "name": "fcitx5-gtk",
@@ -1107,13 +1105,11 @@
     },
     {
       "name": "flex",
-      "version": "2.6.4",
-      "url": "https://github.com/westes/flex/releases/download/v2.6.4/flex-2.6.4.tar.gz",
-      "filename": "flex-2.6.4.tar.gz",
-      "sha512": "e9785f3d620a204b7d20222888917dc065c2036cae28667065bf7862dfa1b25235095a12fd04efdbd09bfd17d3452e6b9ef953a8c1137862ff671c97132a082e",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/flex/flex-2.6.4.tar.gz/sha512/e9785f3d620a204b7d20222888917dc065c2036cae28667065bf7862dfa1b25235095a12fd04efdbd09bfd17d3452e6b9ef953a8c1137862ff671c97132a082e/flex-2.6.4.tar.gz"
-      ]
+      "version": "2.7.24",
+      "url": "https://github.com/westes/flex/releases/download/v2.7.24/flex-2.7.24.tar.gz",
+      "filename": "flex-2.7.24.tar.gz",
+      "sha512": "6a567857ce75c09232afc89e35d41c3b21fb2b0c88612cc7b6907a604820c24776ecbf1ab4381128ed46f4d640f1ef1a2209fbe362b204ddf6b3a512008ed5e6",
+      "fallback_urls": []
     },
     {
       "name": "flite",
@@ -2448,12 +2444,12 @@
     },
     {
       "name": "ibus-typing-booster",
-      "version": "2.31.6",
-      "url": "https://github.com/mike-fabian/ibus-typing-booster/releases/download/2.31.6/ibus-typing-booster-2.31.6.tar.gz",
-      "filename": "ibus-typing-booster-2.31.6.tar.gz",
-      "sha512": "62a516d7f195a159f414d41ead9a42fe2e4ccf26bb6a2f21874f163e077812bea498ce9ccef3c5a866549ebff46e877b51f27491da699ac4f48a680bb4bc08f1",
+      "version": "2.31.7",
+      "url": "https://github.com/mike-fabian/ibus-typing-booster/releases/download/2.31.7/ibus-typing-booster-2.31.7.tar.gz",
+      "filename": "ibus-typing-booster-2.31.7.tar.gz",
+      "sha512": "f7c98b99fe49b7e7d78c88682961218b57bbf408cd19350869babdf2ad4d637fe88f46013e61cdc695ec5479a230cac745983294b6be82fa0825cfaa31e5024e",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/ibus-typing-booster/ibus-typing-booster-2.31.6.tar.gz/sha512/62a516d7f195a159f414d41ead9a42fe2e4ccf26bb6a2f21874f163e077812bea498ce9ccef3c5a866549ebff46e877b51f27491da699ac4f48a680bb4bc08f1/ibus-typing-booster-2.31.6.tar.gz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/ibus-typing-booster/ibus-typing-booster-2.31.7.tar.gz/sha512/f7c98b99fe49b7e7d78c88682961218b57bbf408cd19350869babdf2ad4d637fe88f46013e61cdc695ec5479a230cac745983294b6be82fa0825cfaa31e5024e/ibus-typing-booster-2.31.7.tar.gz"
       ],
       "stage": 1
     },
@@ -2479,13 +2475,13 @@
     },
     {
       "name": "igt-gpu-tools",
-      "version": "2.5",
-      "url": "https://xorg.freedesktop.org/archive/individual/app/igt-gpu-tools-2.5.tar.xz",
-      "filename": "igt-gpu-tools-2.5.tar.xz",
+      "version": "2.7",
+      "url": "https://xorg.freedesktop.org/archive/individual/app/igt-gpu-tools-2.7.tar.xz",
+      "filename": "igt-gpu-tools-2.7.tar.xz",
       "feed": "https://release-monitoring.org/project/12378",
-      "sha512": "0da8f56a76bb79186da95545be63b8fa82c93edfe9b5fe6ffe43017deb792601545bba292c516b525e1e29087e9b048751df4875d8a7a64e265bac943bf6be81",
+      "sha512": "6b575d79b329457d1e9d7a3e20c11252db46ea9d785ba9638d44e1108c19c5e2c5a78325e9b5da3dd838a23e93584445b9ea1d94b2a258e8a36268360a72ef74",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/igt-gpu-tools/igt-gpu-tools-2.5.tar.xz/sha512/0da8f56a76bb79186da95545be63b8fa82c93edfe9b5fe6ffe43017deb792601545bba292c516b525e1e29087e9b048751df4875d8a7a64e265bac943bf6be81/igt-gpu-tools-2.5.tar.xz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/igt-gpu-tools/igt-gpu-tools-2.7.tar.xz/sha512/6b575d79b329457d1e9d7a3e20c11252db46ea9d785ba9638d44e1108c19c5e2c5a78325e9b5da3dd838a23e93584445b9ea1d94b2a258e8a36268360a72ef74/igt-gpu-tools-2.7.tar.xz"
       ]
     },
     {
@@ -2539,12 +2535,12 @@
     },
     {
       "name": "intel-gmmlib",
-      "version": "22.10.2",
-      "url": "https://github.com/intel/gmmlib/archive/intel-gmmlib-22.10.2.tar.gz",
-      "filename": "intel-gmmlib-22.10.2.tar.gz",
-      "sha512": "577bb4b8ebe8d6e6dcf17b51bade741c0d523b462dfc188384e06d97f74419a27d3480c21f11f605801cb8b14c2d0d20c9d88e71e7da9af48a95590022081da5",
+      "version": "22.11.0",
+      "url": "https://github.com/intel/gmmlib/archive/intel-gmmlib-22.11.0.tar.gz",
+      "filename": "intel-gmmlib-22.11.0.tar.gz",
+      "sha512": "b20a18d5fa97d8dac34d920e2be0630479616753809add02bb3109f81dbba913e0750d0b64e022c98f923456cb4999f8defa7ce2a3c3c98277e12524fb2002ce",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/intel-gmmlib/intel-gmmlib-22.10.2.tar.gz/sha512/577bb4b8ebe8d6e6dcf17b51bade741c0d523b462dfc188384e06d97f74419a27d3480c21f11f605801cb8b14c2d0d20c9d88e71e7da9af48a95590022081da5/intel-gmmlib-22.10.2.tar.gz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/intel-gmmlib/intel-gmmlib-22.11.0.tar.gz/sha512/b20a18d5fa97d8dac34d920e2be0630479616753809add02bb3109f81dbba913e0750d0b64e022c98f923456cb4999f8defa7ce2a3c3c98277e12524fb2002ce/intel-gmmlib-22.11.0.tar.gz"
       ]
     },
     {
@@ -3743,11 +3739,11 @@
     },
     {
       "name": "libinput",
-      "version": "1.33.0",
-      "url": "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.33.0/libinput-1.33.0.tar.bz2",
-      "filename": "libinput-1.33.0.tar.bz2",
+      "version": "1.33.1",
+      "url": "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.33.1/libinput-1.33.1.tar.bz2",
+      "filename": "libinput-1.33.1.tar.bz2",
       "feed": "https://gitlab.freedesktop.org/libinput/libinput/-/archive/1.31.3/libinput-1.31.3.tar.bz2",
-      "sha512": "21ae79ec0a696d2f00da8e6bc2ce1154d8440868f4e937b7a0b05261c14a03ce5bab1d7b87c4d1ff18b92a37f39e7fc17fc65db37e5c707e4132d5eb24ac2326",
+      "sha512": "4858f4c28f41f25e69bb616357d3a0aee9755b7a8faf689038d6d9e30eb38e6d959332ccf4c6ff94eadeb729a4bfe9106728169fe4c3994435c38e92fb3617f3",
       "fallback_urls": []
     },
     {
@@ -3899,11 +3895,11 @@
     },
     {
       "name": "libmediainfo",
-      "version": "26.10",
-      "url": "https://mediaarea.net/download/source/libmediainfo/26.10/libmediainfo_26.10.tar.xz",
-      "filename": "libmediainfo_26.10.tar.xz",
+      "version": "26.12",
+      "url": "https://mediaarea.net/download/source/libmediainfo/26.12/libmediainfo_26.12.tar.xz",
+      "filename": "libmediainfo_26.12.tar.xz",
       "feed": "https://release-monitoring.org/project/16249",
-      "sha512": "5b155195d92c098c05ea7e9bd5af884350186367297535a3d533a6657bb7a1f0a307d585a10e92caaca0a0d16815c90525b9bb9de9bfc373d44f89cad7ee8c6a"
+      "sha512": "2410ca2c158a3c92c3dbfb4a8b706f2ecd8c94d524b66c9fba514621d2a8d99e08b1e2872c8caab64aebe08eaeafd0e132f44c3d0b17bb88e264bdfe5e0df5de"
     },
     {
       "name": "libmicrohttpd",
@@ -4019,14 +4015,12 @@
     },
     {
       "name": "libnvme",
-      "version": "1.16.2",
-      "url": "https://github.com/linux-nvme/libnvme/archive/v1.16.2/libnvme-1.16.2.tar.gz",
-      "filename": "libnvme-1.16.2.tar.gz",
+      "version": "1.17",
+      "url": "https://github.com/linux-nvme/libnvme/archive/v1.17/libnvme-1.17.tar.gz",
+      "filename": "libnvme-1.17.tar.gz",
       "feed": "https://github.com/linux-nvme/libnvme/archive/v1.16.2/libnvme-1.16.2.tar.gz",
-      "sha512": "e3a4b6d4906e7dc5f894042adc6490bc7e71bf096d39f216c8c742bc5c527a701a87cb3ee8eea305fa557d1b312513c3394f7d6030000e320a2d668c53215fb5",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/libnvme/libnvme-1.16.2.tar.gz/sha512/e3a4b6d4906e7dc5f894042adc6490bc7e71bf096d39f216c8c742bc5c527a701a87cb3ee8eea305fa557d1b312513c3394f7d6030000e320a2d668c53215fb5/libnvme-1.16.2.tar.gz"
-      ]
+      "sha512": "0ce62925eef595068d64c7c8ab54ea6d5e617656563fd7cee1344b86ed0d4eda9d87168dfa01bb1659bb3c496c34925f18badf52b461a0962e3d903dc349d4df",
+      "fallback_urls": []
     },
     {
       "name": "libogg",
@@ -4108,14 +4102,12 @@
     },
     {
       "name": "libpciaccess",
-      "version": "0.19",
-      "url": "https://xorg.freedesktop.org/archive/individual/lib/libpciaccess-0.19.tar.xz",
-      "filename": "libpciaccess-0.19.tar.xz",
+      "version": "0.19.1",
+      "url": "https://xorg.freedesktop.org/archive/individual/lib/libpciaccess-0.19.1.tar.xz",
+      "filename": "libpciaccess-0.19.1.tar.xz",
       "feed": "https://release-monitoring.org/project/1703",
-      "sha512": "a20ea0ef3d650e2cdc18423ea4770780ce273c35115eece85dbbb59e5f2e24bdbaf88e53b1648f2c5d4fa34b015a3fe8318721bf5655a86a835db323e6ecd4f7",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/libpciaccess/libpciaccess-0.19.tar.xz/sha512/a20ea0ef3d650e2cdc18423ea4770780ce273c35115eece85dbbb59e5f2e24bdbaf88e53b1648f2c5d4fa34b015a3fe8318721bf5655a86a835db323e6ecd4f7/libpciaccess-0.19.tar.xz"
-      ]
+      "sha512": "24d86b191327a2d4c6dd3b7eceb80e5bbc92da0eaa269285089049c15d6ca7039308303f2a0f8e64262ad6c3950dc147cf887f9f29584c8625997369b225c8e8",
+      "fallback_urls": []
     },
     {
       "name": "libpfm",
@@ -4409,14 +4401,14 @@
     },
     {
       "name": "libtalloc",
-      "version": "2.5.0",
-      "url": "https://www.samba.org/ftp/talloc/talloc-2.5.0.tar.gz",
-      "filename": "talloc-2.5.0.tar.gz",
+      "version": "2.6.0",
+      "url": "https://www.samba.org/ftp/talloc/talloc-2.6.0.tar.gz",
+      "filename": "talloc-2.6.0.tar.gz",
       "feed": "https://release-monitoring.org/project/1733",
-      "sha512": "4503e753ddc3bc4c4279a8a1c6a3c623a228bc1991b35f4d25658602dd9688fc6297d0d535ffd193dcb04a83ce9ac8dc35a8accd35fac329b139f59ceba6891f",
+      "sha512": "b2cab89809203f2ba789c40fac82c2ce162087b34349874abc2cd5e1c0677e4013c952a011043bf142257a885a7005027ce3dae40f521832a6e7a9cfac8b7975",
       "stage": 0,
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/libtalloc/talloc-2.5.0.tar.gz/sha512/4503e753ddc3bc4c4279a8a1c6a3c623a228bc1991b35f4d25658602dd9688fc6297d0d535ffd193dcb04a83ce9ac8dc35a8accd35fac329b139f59ceba6891f/talloc-2.5.0.tar.gz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/libtalloc/talloc-2.6.0.tar.gz/sha512/b2cab89809203f2ba789c40fac82c2ce162087b34349874abc2cd5e1c0677e4013c952a011043bf142257a885a7005027ce3dae40f521832a6e7a9cfac8b7975/talloc-2.6.0.tar.gz"
       ]
     },
     {
@@ -4751,11 +4743,11 @@
     },
     {
       "name": "libzen",
-      "version": "0.4.41",
-      "url": "https://mediaarea.net/download/source/libzen/0.4.41/libzen_0.4.41.tar.bz2",
-      "filename": "libzen_0.4.41.tar.bz2",
+      "version": "0.4.42",
+      "url": "https://mediaarea.net/download/source/libzen/0.4.42/libzen_0.4.42.tar.bz2",
+      "filename": "libzen_0.4.42.tar.bz2",
       "feed": "https://release-monitoring.org/project/1810",
-      "sha512": "a65bd9753a4d5676eaaf1c6d3e8d6fbd460b0dfee8a5a80708b3924ad1aa2ecfe0059b6d2c6f6e490a6367727f049cafd5d86fca584e11063cb1ca376e07e529"
+      "sha512": "747b4e67db8cfdc0200c6e80dd18f0791bf9566794b68ac30171c6b44058edb1339c219e0cdde0e7a4960c70328c44acba809356a298e674617a80d0623e897d"
     },
     {
       "name": "lilv",
@@ -5105,10 +5097,10 @@
     },
     {
       "name": "mtr",
-      "version": "0.96",
-      "url": "https://github.com/traviscross/mtr/archive/v0.96/mtr-0.96.tar.gz",
-      "filename": "mtr-0.96.tar.gz",
-      "sha512": "893c5f4623ba437bca309633ce1911c900e33a51252fce5f68ea8e74885302f744198e5616ba0155b4e09fb34eedba7e41ac4507403dc9d657e295ccf66c7d31"
+      "version": "0.97",
+      "url": "https://github.com/traviscross/mtr/archive/v0.97/mtr-0.97.tar.gz",
+      "filename": "mtr-0.97.tar.gz",
+      "sha512": "e1f049c7a5fc1f904c104d2c86102ef88871f85226e533bf3816983bcc0527254e83dd22a4d14bcca9fa7c5c61d3f060625ee8117053fe2116c9c7b9268c7057"
     },
     {
       "name": "mutter",
@@ -5242,13 +5234,13 @@
     },
     {
       "name": "ntfs-3g",
-      "version": "2026.9.28",
-      "url": "https://tuxera.com/opensource/ntfs-3g_ntfsprogs-2026.9.28.tgz",
-      "filename": "ntfs-3g_ntfsprogs-2026.9.28.tgz",
+      "version": "2026.12.17",
+      "url": "https://tuxera.com/opensource/ntfs-3g_ntfsprogs-2026.12.17.tgz",
+      "filename": "ntfs-3g_ntfsprogs-2026.12.17.tgz",
       "feed": "https://release-monitoring.org/project/2504",
-      "sha512": "9300d38e3dc790506f7d5a14c0c5fb4ff567d6acaaaca7f4a3c3a24beb01c54145135be61363302590d9c65cf26c338d57cf7eb1757c785f5d3586335bc3480f",
+      "sha512": "be6151638dc600dab55884dab3e39fa9ecf13e8eeda461798109a9c57ed42d1dbd9e9a2bcc9913e3cd9dfd0439d9654d7d52745ef5a228d614fddd6c21d86961",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/ntfs-3g/ntfs-3g_ntfsprogs-2026.9.28.tgz/sha512/9300d38e3dc790506f7d5a14c0c5fb4ff567d6acaaaca7f4a3c3a24beb01c54145135be61363302590d9c65cf26c338d57cf7eb1757c785f5d3586335bc3480f/ntfs-3g_ntfsprogs-2026.9.28.tgz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/ntfs-3g/ntfs-3g_ntfsprogs-2026.12.17.tgz/sha512/be6151638dc600dab55884dab3e39fa9ecf13e8eeda461798109a9c57ed42d1dbd9e9a2bcc9913e3cd9dfd0439d9654d7d52745ef5a228d614fddd6c21d86961/ntfs-3g_ntfsprogs-2026.12.17.tgz"
       ],
       "stage": 1
     },
@@ -5952,13 +5944,13 @@
     },
     {
       "name": "python-argcomplete",
-      "version": "3.6.3",
-      "url": "https://files.pythonhosted.org/packages/source/a/argcomplete/argcomplete-3.6.3.tar.gz",
-      "filename": "argcomplete-3.6.3.tar.gz",
+      "version": "3.9.3",
+      "url": "https://files.pythonhosted.org/packages/source/a/argcomplete/argcomplete-3.9.3.tar.gz",
+      "filename": "argcomplete-3.9.3.tar.gz",
       "feed": "https://release-monitoring.org/project/3773",
-      "sha512": "d07756a8439fd8f30ea2823bbbe35b102c6822af907eed5d43649a378a703d8c20394127a842c9d6ce0af50d333518450d15c29fc3471e178c681ad95fa43a0a",
+      "sha512": "042f8c67f076afebd471d3670437c20f04fa591dfb6e8a533a7a303376808962432ffe150cd99c0b960baebf02bc86906e93dfd8b8f2e859765b517a9af441ac",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/python-argcomplete/argcomplete-3.6.3.tar.gz/sha512/d07756a8439fd8f30ea2823bbbe35b102c6822af907eed5d43649a378a703d8c20394127a842c9d6ce0af50d333518450d15c29fc3471e178c681ad95fa43a0a/argcomplete-3.6.3.tar.gz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/python-argcomplete/argcomplete-3.9.3.tar.gz/sha512/042f8c67f076afebd471d3670437c20f04fa591dfb6e8a533a7a303376808962432ffe150cd99c0b960baebf02bc86906e93dfd8b8f2e859765b517a9af441ac/argcomplete-3.9.3.tar.gz"
       ]
     },
     {
@@ -6153,11 +6145,11 @@
     },
     {
       "name": "python-linux-procfs",
-      "version": "0.7.4",
-      "url": "https://cdn.kernel.org/pub/software/libs/python/python-linux-procfs/python-linux-procfs-0.7.4.tar.xz",
-      "filename": "python-linux-procfs-0.7.4.tar.xz",
+      "version": "0.7.5",
+      "url": "https://cdn.kernel.org/pub/software/libs/python/python-linux-procfs/python-linux-procfs-0.7.5.tar.xz",
+      "filename": "python-linux-procfs-0.7.5.tar.xz",
       "feed": "https://release-monitoring.org/project/384771",
-      "sha512": "99254aec2f205617391ed4d8833d8f20a1eaa6ef33042acbe4e19815976dca9cc3b41e00077fd4a51d15d8a0c83ea6934aa5fbd7bb1d9470c01b1811b0a54ea1"
+      "sha512": "8e966348c0fe76904df8d5e9f048c7e5d3240bbf5697d177fca250c919c8dc9f0585f67194cf91de5b38a5973dc88542141c52599770eff4ea84548124c8fd05"
     },
     {
       "name": "python-llfuse",
@@ -6190,13 +6182,11 @@
     },
     {
       "name": "python-pam",
-      "version": "2.1.1",
-      "url": "https://github.com/FirefighterBlu3/python-pam/archive/v2.1.1/python-pam-2.1.1.tar.gz",
-      "filename": "python-pam-2.1.1.tar.gz",
-      "sha512": "ef1c3f904d70dea81cb6f2c5166096db226939c657ed7bb397a100718973ca2bc0f9dad5d862f2e4b6fa57ec43ddc2bc86932a16fffa03b6f769d57f8b74fc1c",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/python-pam/python-pam-2.1.1.tar.gz/sha512/ef1c3f904d70dea81cb6f2c5166096db226939c657ed7bb397a100718973ca2bc0f9dad5d862f2e4b6fa57ec43ddc2bc86932a16fffa03b6f769d57f8b74fc1c/python-pam-2.1.1.tar.gz"
-      ]
+      "version": "2.1.2",
+      "url": "https://github.com/FirefighterBlu3/python-pam/archive/v2.1.2/python-pam-2.1.2.tar.gz",
+      "filename": "python-pam-2.1.2.tar.gz",
+      "sha512": "40a0ca2ecb1488fc86a32f1ce94576f0f27cff8cfd52dea80b93fa099ac0c2d1a7c2aa99fbc2a968195e1e49b55bb2fa1d72248b285eefcc072c82469f8b9b02",
+      "fallback_urls": []
     },
     {
       "name": "python-pexpect",
@@ -6757,13 +6747,11 @@
     },
     {
       "name": "simdutf",
-      "version": "9.3.3",
-      "url": "https://github.com/simdutf/simdutf/archive/v9.3.3/simdutf-9.3.3.tar.gz",
-      "filename": "simdutf-9.3.3.tar.gz",
-      "sha512": "3639f51386f14178fa6681d5c305fb21acb57a45c3dc95c78bfc27e796f714ea8f1d1bba84fd1027f7763e4fe53735bdfb68cd04ae8c2e34fa512dd1bc4e7318",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/simdutf/simdutf-9.3.3.tar.gz/sha512/3639f51386f14178fa6681d5c305fb21acb57a45c3dc95c78bfc27e796f714ea8f1d1bba84fd1027f7763e4fe53735bdfb68cd04ae8c2e34fa512dd1bc4e7318/simdutf-9.3.3.tar.gz"
-      ]
+      "version": "9.6.0",
+      "url": "https://github.com/simdutf/simdutf/archive/v9.6.0/simdutf-9.6.0.tar.gz",
+      "filename": "simdutf-9.6.0.tar.gz",
+      "sha512": "37fc0cd9f58cf5a1dab769cb8d7521ac59d3ed10fce2333a6b20147e6602a24e6f430cd91869f67cdfcc87658aeb053a60de64182bb051ef244eb7fa8e22ad4f",
+      "fallback_urls": []
     },
     {
       "name": "slang",
@@ -6828,12 +6816,12 @@
     },
     {
       "name": "sos",
-      "version": "4.12.1",
-      "url": "https://github.com/sosreport/sos/archive/4.12.1.tar.gz",
-      "filename": "4.12.1.tar.gz",
-      "sha512": "74dc6e3d4f53db0f2e910ce419b7a06754d0bc30b3d0cf724e960c43583e2c965039f3a7d603c89be1d8b7592bbb83835128d855c59f14e58e618253c87c6401",
+      "version": "4.12.2",
+      "url": "https://github.com/sosreport/sos/archive/4.12.2.tar.gz",
+      "filename": "4.12.2.tar.gz",
+      "sha512": "5046e7a1f5c17dbc779448cc28dfd8f10cc34ec3dda145232c5c598b8e06c0e3c7b1aa498c12395d62cb6343c4b551b279c97976312e9d8ead7c3dd27312fba3",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/sos/4.12.1.tar.gz/sha512/74dc6e3d4f53db0f2e910ce419b7a06754d0bc30b3d0cf724e960c43583e2c965039f3a7d603c89be1d8b7592bbb83835128d855c59f14e58e618253c87c6401/4.12.1.tar.gz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/sos/4.12.2.tar.gz/sha512/5046e7a1f5c17dbc779448cc28dfd8f10cc34ec3dda145232c5c598b8e06c0e3c7b1aa498c12395d62cb6343c4b551b279c97976312e9d8ead7c3dd27312fba3/4.12.2.tar.gz"
       ]
     },
     {
@@ -7375,14 +7363,12 @@
     },
     {
       "name": "udisks2",
-      "version": "2.11.2",
-      "url": "https://github.com/storaged-project/udisks/releases/download/udisks-2.11.2/udisks-2.11.2.tar.bz2",
-      "filename": "udisks-2.11.2.tar.bz2",
+      "version": "2.12.1",
+      "url": "https://github.com/storaged-project/udisks/releases/download/udisks-2.12.1/udisks-2.12.1.tar.bz2",
+      "filename": "udisks-2.12.1.tar.bz2",
       "feed": "https://github.com/storaged-project/udisks/releases/download/udisks-2.11.2/udisks-2.11.2.tar.bz2",
-      "sha512": "3996ac935cb330eb7f286f25a716da52ca374b14cc7b4f2e60a7e4b0b0745559607fa8c6d1e96e777b44eb8e07eb16e1ad6bc00b3051adea14e865df3efa2662",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/udisks2/udisks-2.11.2.tar.bz2/sha512/3996ac935cb330eb7f286f25a716da52ca374b14cc7b4f2e60a7e4b0b0745559607fa8c6d1e96e777b44eb8e07eb16e1ad6bc00b3051adea14e865df3efa2662/udisks-2.11.2.tar.bz2"
-      ]
+      "sha512": "afe013134c891d67af57e45e08842caf3dfe8aedd7da5b7a9850dd22b6aa059a5a7323b9fc7c4cd34462ed80642a6c7748b904692eb993dada39c979b87f2428",
+      "fallback_urls": []
     },
     {
       "name": "umotd",
@@ -7699,13 +7685,11 @@
     },
     {
       "name": "weston",
-      "version": "16.0.2",
-      "url": "https://gitlab.freedesktop.org/wayland/weston/-/releases/16.0.2/downloads/weston-16.0.2.tar.xz",
-      "filename": "weston-16.0.2.tar.xz",
-      "sha512": "a82bc452e9eb5d690846668bf5d19b794b6a1e52d9c5cc89b5b7796ec53cdc5b11b88b1b5ed1fc4d38de5ee0884198d0e9e741b4101cedbd83304bf08f4b240e",
-      "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/weston/weston-16.0.2.tar.xz/sha512/a82bc452e9eb5d690846668bf5d19b794b6a1e52d9c5cc89b5b7796ec53cdc5b11b88b1b5ed1fc4d38de5ee0884198d0e9e741b4101cedbd83304bf08f4b240e/weston-16.0.2.tar.xz"
-      ]
+      "version": "16.0.93",
+      "url": "https://gitlab.freedesktop.org/wayland/weston/-/releases/16.0.93/downloads/weston-16.0.93.tar.xz",
+      "filename": "weston-16.0.93.tar.xz",
+      "sha512": "16f4629608791c1aed27d3fc5da323bf681e49b32e3f0f0669d6a28a728e4a529c5e82b6c8649c4d893796a51de8d1bd13707c3337c9ddcc2ac1d4b0cdd808d8",
+      "fallback_urls": []
     },
     {
       "name": "wget2",
@@ -7907,12 +7891,12 @@
     },
     {
       "name": "xdg-desktop-portal",
-      "version": "1.22.1",
-      "url": "https://github.com/flatpak/xdg-desktop-portal/releases/download/1.22.1/xdg-desktop-portal-1.22.1.tar.xz",
-      "filename": "xdg-desktop-portal-1.22.1.tar.xz",
-      "sha512": "c37319e84d8830e19e1fe4dd21d909c2fd9d7a9deb2720d3f83d33bbe00bac4c22e49018c1c8be0d0c4c038a9a236748ba03c73d2f1351de7bf9ad4fbffee4c8",
+      "version": "1.22.2",
+      "url": "https://github.com/flatpak/xdg-desktop-portal/releases/download/1.22.2/xdg-desktop-portal-1.22.2.tar.xz",
+      "filename": "xdg-desktop-portal-1.22.2.tar.xz",
+      "sha512": "810aa4ef1b4bca089e48694e363cb8e4037b07a51e96068aca61f8c856bea9eb6a02ea47174799ef14f096c016432f9d8e8f0d5cddc5fb65dd89092d2ea727a7",
       "fallback_urls": [
-        "https://src.fedoraproject.org/repo/pkgs/rpms/xdg-desktop-portal/xdg-desktop-portal-1.22.1.tar.xz/sha512/c37319e84d8830e19e1fe4dd21d909c2fd9d7a9deb2720d3f83d33bbe00bac4c22e49018c1c8be0d0c4c038a9a236748ba03c73d2f1351de7bf9ad4fbffee4c8/xdg-desktop-portal-1.22.1.tar.xz"
+        "https://src.fedoraproject.org/repo/pkgs/rpms/xdg-desktop-portal/xdg-desktop-portal-1.22.2.tar.xz/sha512/810aa4ef1b4bca089e48694e363cb8e4037b07a51e96068aca61f8c856bea9eb6a02ea47174799ef14f096c016432f9d8e8f0d5cddc5fb65dd89092d2ea727a7/xdg-desktop-portal-1.22.2.tar.xz"
       ]
     },
     {
